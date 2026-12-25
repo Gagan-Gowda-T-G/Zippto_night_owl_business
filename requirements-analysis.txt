@@ -1,0 +1,4 @@
+duckdb
+scipy
+numpy
+reportlab
